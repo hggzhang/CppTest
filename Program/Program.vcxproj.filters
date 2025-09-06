@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ModernCPPTest">
+      <UniqueIdentifier>{3c69d7da-5879-4256-bbf7-6427f0ec7519}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Comm">
+      <UniqueIdentifier>{e66aa9e6-62fe-420c-8e5a-1fd7a06132b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Comm\Event">
+      <UniqueIdentifier>{5a12ebba-9c99-4837-a7cb-f3353e9de41c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modrenc_auto_decltype.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modrenc_lambda.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modrenc_rvalueref_stdmove.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\ModernCppTestMain.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="Comm\Logger.cpp">
+      <Filter>Comm</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modrenc_template.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modrenc_smart_pointer.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modrenc_constexpr.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modernc_range_for.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="ModernCPPTest\modernc_thread.cpp">
+      <Filter>ModernCPPTest</Filter>
+    </ClCompile>
+    <ClCompile Include="EventBus.cpp">
+      <Filter>Comm\Event</Filter>
+    </ClCompile>
+    <ClCompile Include="EventTestMain.cpp">
+      <Filter>Comm\Event</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ModernCPPTest\ModernCppTestHeader.h">
+      <Filter>ModernCPPTest</Filter>
+    </ClInclude>
+    <ClInclude Include="Header.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Comm\Logger.h">
+      <Filter>Comm</Filter>
+    </ClInclude>
+    <ClInclude Include="Event.h">
+      <Filter>Comm\Event</Filter>
+    </ClInclude>
+    <ClInclude Include="EventBus.h">
+      <Filter>Comm\Event</Filter>
+    </ClInclude>
+    <ClInclude Include="EventTestHeader.h">
+      <Filter>Comm\Event</Filter>
+    </ClInclude>
+    <ClInclude Include="TSingleton.h">
+      <Filter>Comm</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
